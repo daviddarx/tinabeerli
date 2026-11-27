@@ -142,6 +142,32 @@ seo.languages.forEach(lang => {
   });
 });
 
+const sitemapEntries = seo.languages
+  .map(lang =>
+    Object.keys(seo.pages)
+      .map(
+        name =>
+          `<url><loc>${pageUrl(lang, name)}</loc>` +
+          seo.languages
+            .map(
+              l =>
+                `<xhtml:link rel="alternate" hreflang="${l}" href="${pageUrl(
+                  l,
+                  name
+                )}"/>`
+            )
+            .join("") +
+          `</url>`
+      )
+      .join("\n")
+  )
+  .join("\n");
+
+fs.writeFileSync(
+  path.join(dist, "sitemap.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemapEntries}\n</urlset>\n`
+);
+
 console.log(
   `Prerendered ${seo.languages.length * Object.keys(seo.pages).length} pages`
 );
