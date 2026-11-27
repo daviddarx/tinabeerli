@@ -2,7 +2,12 @@ import Vue from "vue";
 import VueRouter from "vue-router";
 import getBrowserLocale from "./util/i18n/get-browser-locale";
 import { supportedLocalesInclude } from "./util/i18n/supported-locales";
-import { setDocumentLang, setDocumentTitle } from "./util/i18n/document";
+import {
+  setDocumentLang,
+  setDocumentTitle,
+  setDocumentDescription
+} from "./util/i18n/document";
+import seo from "./seo.json";
 import RouterView from "./components/router-view.vue";
 import Home from "./components/pages/home.vue";
 import Beratung from "./components/pages/beratung.vue";
@@ -53,7 +58,6 @@ const router = new VueRouter({
         }
 
         setDocumentLang(i18n.locale);
-        setDocumentTitle(i18n.t("app.title"));
 
         return next();
       },
@@ -111,6 +115,13 @@ const router = new VueRouter({
   mode: "history",
   base: process.env.BASE_URL,
   linkActiveClass: "is-current"
+});
+
+router.afterEach(to => {
+  const page = seo.pages[to.name];
+  const meta = page && page[to.params.lang];
+  setDocumentTitle(meta ? meta.title : i18n.t("app.title"));
+  if (meta) setDocumentDescription(meta.description);
 });
 
 export default router;

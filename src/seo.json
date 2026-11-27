@@ -1,0 +1,73 @@
+{
+  "siteUrl": "https://www.tinabeerli.ch",
+  "languages": ["de", "fr"],
+  "defaultLanguage": "de",
+  "pages": {
+    "home": {
+      "content": "home",
+      "de": {
+        "title": "Paartherapie & Beziehungsberatung in Zürich | Tina Beerli",
+        "description": "Paartherapie, Paarberatung und Beziehungsberatung in Zürich auf Deutsch und Französisch. Systemische Einzel-, Paar- und Familienberatung sowie Sexualtherapie am Stauffacher."
+      },
+      "fr": {
+        "title": "Thérapie de couple & conseil relationnel à Zurich | Tina Beerli",
+        "description": "Thérapie de couple, conseil conjugal et consultations relationnelles à Zurich, en français et en allemand. Consultations systémiques individuelles, de couple, familiales et sexothérapie."
+      }
+    },
+    "beratung": {
+      "content": "beratung",
+      "de": {
+        "title": "Paarberatung, Sexualtherapie & Einzelberatung in Zürich | Tina Beerli",
+        "description": "Systemische Paarberatung, Paartherapie, Sexualtherapie, Einzel- und Familienberatung in Zürich. Themen, Arbeitsweise und Tarife für Einzelpersonen, Paare und Familien."
+      },
+      "fr": {
+        "title": "Consultations de couple, sexothérapie & individuelles à Zurich | Tina Beerli",
+        "description": "Thérapie de couple, sexothérapie, consultations individuelles et familiales systémiques à Zurich. Thèmes, approche et tarifs pour personnes seules, couples et familles."
+      }
+    },
+    "ueber-mich": {
+      "content": "uebermich",
+      "de": {
+        "title": "Über mich – Systemische Beraterin & Sexualtherapeutin in Zürich | Tina Beerli",
+        "description": "Tina Beerli, systemische Beraterin (MAS) und Sexualtherapeutin (DAS Universität Basel) mit Weiterbildung in Emotionsfokussierter Paartherapie. Werdegang und Ausbildungen."
+      },
+      "fr": {
+        "title": "À propos – Conseillère systémique & sexothérapeute à Zurich | Tina Beerli",
+        "description": "Tina Beerli, conseillère systémique (MAS) et sexothérapeute (DAS Université de Bâle), formée en thérapie de couple centrée sur les émotions. Parcours et formations."
+      }
+    },
+    "kontakt": {
+      "content": "kontakt",
+      "de": {
+        "title": "Kontakt – Praxis am Stauffacher, Zürich | Tina Beerli",
+        "description": "Praxis für Paar-, Einzel- und Familienberatung an der Badenerstrasse 21, 8004 Zürich, beim Stauffacher. Anfragen per E-Mail an kontakt@tinabeerli.ch oder Telefon."
+      },
+      "fr": {
+        "title": "Contact – Cabinet au Stauffacher, Zurich | Tina Beerli",
+        "description": "Cabinet de consultations de couple, individuelles et familiales à la Badenerstrasse 21, 8004 Zurich, au Stauffacher. Demandes par e-mail à kontakt@tinabeerli.ch ou par téléphone."
+      }
+    },
+    "impressum": {
+      "content": "impressum",
+      "de": {
+        "title": "Impressum | Tina Beerli",
+        "description": "Impressum der Website von Tina Beerli, Psychologische Einzel- & Beziehungsberatung in Zürich."
+      },
+      "fr": {
+        "title": "Mentions légales | Tina Beerli",
+        "description": "Mentions légales du site de Tina Beerli, consultations psychologiques individuelles & relationnelles à Zurich."
+      }
+    },
+    "datenschutz": {
+      "content": "datenschutz",
+      "de": {
+        "title": "Datenschutz | Tina Beerli",
+        "description": "Datenschutzerklärung der Website von Tina Beerli, Psychologische Einzel- & Beziehungsberatung in Zürich."
+      },
+      "fr": {
+        "title": "Protection des données | Tina Beerli",
+        "description": "Déclaration de protection des données du site de Tina Beerli, consultations psychologiques à Zurich."
+      }
+    }
+  }
+}
